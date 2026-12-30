@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: crystal-config
+  namespace: crystal-ai
+data:
+  HTTP_PORT: "8080"
+  GRPC_PORT: "50051"
+  STORAGE_MODE: "postgres"
+  CACHE_MODE: "redis"
+  ML_GRPC_ADDR: "ml-engine:50051"
+  REDIS_ADDR: "redis:6379"
+  CORS_ORIGINS: "http://localhost:5173,http://crystal.local"
+  RATE_LIMIT_RPM: "120"
+  JWT_TTL_HOURS: "12"
