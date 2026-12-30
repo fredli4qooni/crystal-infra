@@ -1,0 +1,9 @@
+docs/
+.env
+.env.*
+!.env.example
+k8s/*secret*.yaml
+!k8s/*secret*.example.yaml
+.DS_Store
+Thumbs.db
+*.log
